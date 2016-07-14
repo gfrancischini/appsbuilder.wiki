@@ -32,3 +32,5 @@ A: Open a ticket, share you ideas and make a pull request :+1:
 5. I've found a bug. What should I do
 A: First, please do a search in open issues to see if the issue or feature request has already been filed. If there is an issue add your comments to this issue. If not please open a new ticket, copy your current solution to a network path or upload it to a server and fill the details in the ticket.
 
+6. I want to deploy an forms. What should I do?
+A: You need to deploy it using Apps Studio
