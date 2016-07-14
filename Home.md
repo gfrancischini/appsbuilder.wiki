@@ -1,6 +1,6 @@
 ## "Download" AppsBuilder and Visual Studio Code (manual process)
 
-1. Copy the folder SpringGlobal (\\br-not-0078\Software) to your local drive (C:)
+1. Copy the folder SpringGlobal (**\\\br-not-0078\Software**) to your local drive (C:)
 2. Execute the vsCode installation (C:\SpringGlobal\AppsBuilder\vscode\1.3.1)
 
 ## Setup your project
