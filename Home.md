@@ -16,6 +16,9 @@
 5. Press ctrl+shit+b and you should select one of the available build settings
 
 
+## Important:
+Do not forget to add/remove the files from you jsproj. (You will broke the build if you forget it)
+
 ## FAQ:
 1. AppsBuilder could not find my XSDs. What should I do?
 A: Open Apps Studio and force a XSD download.
