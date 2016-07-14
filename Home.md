@@ -1,6 +1,6 @@
 ## "Download" AppsBuilder and Visual Studio Code (manual process)
 
-1. Copy the folder SpringGlobal (path to network) to your local drive (C:)
+1. Copy the folder SpringGlobal (\\br-not-0078\Software) to your local drive (C:)
 2. Execute the vsCode installation (C:\SpringGlobal\AppsBuilder\vscode\1.3.1)
 
 ## Setup your project
@@ -28,3 +28,7 @@ A: For now the vscode does not provide an built in xml intellisense.
 
 4. I´m missing a feature
 A: Open a ticket, share you ideas and make a pull request :+1: 
+
+5. I've found a bug. What should I do
+A: First, please do a search in open issues to see if the issue or feature request has already been filed. If there is an issue add your comments to this issue. If not please open a new ticket, copy your current solution to a network path or upload it to a server and fill the details in the ticket.
+
