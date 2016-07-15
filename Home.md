@@ -4,7 +4,7 @@
 2. Execute the vsCode installation (C:\SpringGlobal\AppsBuilder\vscode\1.3.1)
 
 ## Setup your project
-1. Open your mobile apps project folder and copy the contents of the folder templates (C:\SpringGlobal\AppsBuilder\templates) to your mobile project folder root
+1. Open your mobile apps project folder and copy the contents of the folder templates (C:\SpringGlobal\AppsBuilder\templates) to your mobile project root folder 
 2. Open Visual Studio Code and load you project (File -> Open Folder -> Your mobile project root folder)
 3. Go to File -> Preferences -> Keyboard shortcuts and paste the following code:
 `[`
@@ -17,7 +17,7 @@
 
 
 ## Important:
-Do not forget to add/remove the files from you jsproj. (You will broke the build if you forget it)
+Do not forget to add/remove the files from you jsproj. (You will break the build if you forget it)
 
 ## FAQ:
 1. AppsBuilder could not find my XSDs. What should I do?
