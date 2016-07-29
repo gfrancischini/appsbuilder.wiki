@@ -25,7 +25,7 @@ Also, some of the commands are available on right click context menu (group Quic
 
 ## Debugging
 * Press `Ctrl+P` and type `tsconfig.json`. Open the file and check that the configuration `isDebugMode` is true. If not, turn it true and recompile the app with a full clean and deploy (`Ctrl+Shift+P` and type `Mobile Apps : Clean And Deploy Project`)
-* Press `F5` to start the debugging server. If its the first time a new launch configuration will open. Leave everything as is. Hit `F5` again.
+* Press `F5` to start the debugging server. If its the first time a new launch configuration request will open. On the command palette select Apps Debug. Leave everything as is. Hit `F5` again.
 * Set breakpoints in your code to debug your mobile app
 * Connect the Android Client to the server by openning the application or tapping the Android Debug Notification 
 * Find output from your extension in the debug console
