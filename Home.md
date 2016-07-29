@@ -1,20 +1,12 @@
 ## "Download" AppsBuilder and Visual Studio Code (manual process)
 
-1. Copy the folder SpringGlobal (**\\\br-not-0078\Software**) to your local drive (C:)
-2. Execute the vsCode installation (C:\SpringGlobal\AppsBuilder\vscode\1.3.1)
+1. Copy the folder Software (**\\\br-not-0078\Software**) to your machine
+2. Execute the vsCode installation (Software\vscode\1.3.1)
+3. Open vsCode, go to menu Open File and open the both extension in folder Software\Extensions
+
 
 ## Setup your project
-1. Open your mobile apps project folder and copy the contents of the folder templates (C:\SpringGlobal\AppsBuilder\templates) to your mobile project root folder 
-2. Open Visual Studio Code and load you project (File -> Open Folder -> Your mobile project root folder)
-3. Go to File -> Preferences -> Keyboard shortcuts and paste the following code:
-`[`
-`{`
-       `"key": "ctrl+shift+b",    `
-      `"command": "workbench.action.tasks.runTask" }`
-`]`
-4. Open the file serverDeploy.json and configure you environment settings
-5. Press ctrl+shit+b and you should select one of the available build settings
-
+[Setup](https://github.com/gfrancischini/appsbuilder/wiki/Welcome-to-the-first-release-of-Apps-Builder-for-VS-Code-Extension)
 
 ## Important:
 Do not forget to add/remove the files from you jsproj. (You will break the build if you forget it)
