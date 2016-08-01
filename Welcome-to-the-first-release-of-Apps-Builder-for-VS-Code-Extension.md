@@ -18,7 +18,9 @@ Also, some of the commands are available on right click context menu (group Quic
 > Tip: Visit the VS Code documentation and learn more about the build in commands, tasks, extensions. [Documentation](https://code.visualstudio.com/Docs)
 
 ## Get up and running straight away
-* Initialize the application bu running the command palette by pressing (`Ctrl+Shift+P` or `Cmd+Shift+P` on Mac) and typing `Mobile Apps : Initialize Project`. This should create 4 files (appsconfig.json, tsconfig.json, serverDeploy.json and ./.vscode/settings.json)
+* Open your project folder
+* Initialize the application by running the command palette by pressing (`Ctrl+Shift+P` or `Cmd+Shift+P` on Mac) and typing `Mobile Apps : Initialize Project`. This should create 4 files (appsconfig.json, tsconfig.json, serverDeploy.json and ./.vscode/settings.json)
+* Open you project folder and delete the bin folder inside MSeriesAppsTemplates (this is a Apps Studio Trash directory)
 * Restart Visual Studio Code
 * Press `Ctrl+P` and type `serverDeploy.json`. Open the file and configure the server url and your credentials
 * Press `F7` to Compile and Deploy the Application
