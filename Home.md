@@ -29,3 +29,6 @@ A: First, please do a search in open issues to see if the issue or feature reque
 
 6. I want to deploy a forms. What should I do?
 A: You need to deploy it using Apps Studio
+
+7. error TS2304: Cannot find name 'Debugger'.
+A: Be sure  that you are using an mSeries.d.ts > 7.28.2. If not disable debug function at tsconfig.json ("isDebugMode": false)
