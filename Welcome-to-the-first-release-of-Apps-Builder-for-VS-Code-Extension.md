@@ -19,6 +19,7 @@ Also, some of the commands are available on right click context menu (group Quic
 
 ## Get up and running straight away
 * Initialize the application bu running the command palette by pressing (`Ctrl+Shift+P` or `Cmd+Shift+P` on Mac) and typing `Mobile Apps : Initialize Project`. This should create 4 files (appsconfig.json, tsconfig.json, serverDeploy.json and ./.vscode/settings.json)
+* Restart Visual Studio Code
 * Press `Ctrl+P` and type `serverDeploy.json`. Open the file and configure the server url and your credentials
 * Press `F7` to Compile and Deploy the Application
 * Do a sync on your device and your device and you wil be ready to use your just deployed Mobile App
