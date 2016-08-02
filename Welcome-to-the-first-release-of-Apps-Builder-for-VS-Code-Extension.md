@@ -36,6 +36,7 @@ Also, some of the commands are available on right click context menu (group Quic
 
 ## Requirements
 
+Node.js > 0.11
 Visual Studio Code > 1.3.0 - <a href="https://code.visualstudio.com/Download">https://code.visualstudio.com/Download</a>
 
 ## Extension Settings
@@ -68,5 +69,13 @@ This extension contributes the following settings (appsConfigs.json and serverDe
 
 ## Release Notes
 
+### 0.1.2
+Fix a bug that allows to run the build simultaneously
+Add a message when the Project is Initialized
+
+### 0.1.1
+Bugs Fixes
+
 ### 0.1.0
 Initial release of the extension
+
