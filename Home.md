@@ -15,14 +15,14 @@ Do not forget to add/remove the files from you jsproj. (You will break the build
 1. AppsBuilder could not find my XSDs. What should I do?
 A: Open Apps Studio and force a XSD download.
 
-2. AppsBuilder thows an error "Duplicate functions... <check the error code>"
+2. AppsBuilder thows an error "Duplicate functions... "
 A: Please clean the bin folder inside your project source. Make sure that you do this after starting an Apps Studio Build.
 
 3. XML is not showing intellisense
 A: For now the vscode does not provide an built in xml intellisense. 
 
 4. I´m missing a feature
-A: Open a ticket, share you ideas and make a pull request :+1: 
+A: Please, file an issue, share your ideas and make a pull request :+1: 
 
 5. I've found a bug. What should I do
 A: First, please do a search in open issues to see if the issue or feature request has already been filed. If there is an issue add your comments to this issue. If not please open a new ticket, copy your current solution to a network path or upload it to a server and fill the details in the ticket.
