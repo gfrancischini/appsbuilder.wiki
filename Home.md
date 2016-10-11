@@ -2,33 +2,40 @@
 
 1. Copy the folder Software (**\\\br-not-0078\Software**) to your machine
 2. Download the VSCode (https://code.visualstudio.com)
-3. Open VSCode, go to menu Open File and open both extensions in folder Software\Extensions
+
+## Installing all extensions
+Go to the Extensions Windows (Ctrl+Shift+X)
+Click on the button ... and then click on Install from vsix
+Select the file vscode-apps-builder-extension-0.1.3 (**\\\br-not-0078\Software**)
+Click on the button ... and then click on Install from vsix
+Select the file vscode-apps-debug-extension-0.1.0 (**\\\br-not-0078\Software**)
+Click on the button ... and then click on Install from vsix
+Select the file xml-language-client-0.0.4 (**\\\br-not-0078\Software**)
+Restart the IDE
 
 
 ## Setup your project
 [Setup](https://github.com/gfrancischini/appsbuilder/wiki/Welcome-to-the-first-release-of-Apps-Builder-for-VS-Code-Extension)
 
-## Important:
-Do not forget to add/remove the files from you jsproj. (You will break the build if you forget it)
 
 ## FAQ:
-1. AppsBuilder could not find my XSDs. What should I do?
-A: Open Apps Studio and force a XSD download.
-
 2. AppsBuilder thows an error "Duplicate functions... "
 A: Please clean the bin folder inside your project source. Make sure that you do this after starting an Apps Studio Build.
-
-3. XML is not showing intellisense
-A: For now the vscode does not provide an built in xml intellisense. 
 
 4. I´m missing a feature
 A: Please, file an issue, share your ideas and make a pull request :+1: 
 
-5. I've found a bug. What should I do
+5. I've found a bug. What should I do?
 A: First, please do a search in open issues to see if the issue or feature request has already been filed. If there is an issue add your comments to this issue. If not please open a new ticket, copy your current solution to a network path or upload it to a server and fill the details in the ticket.
 
 6. I want to deploy a forms. What should I do?
 A: You need to deploy it using Apps Studio
 
 7. error TS2304: Cannot find name 'Debugger'.
-A: Be sure  that you are using an mSeries.d.ts > 7.28.2. If not disable debug function at tsconfig.json ("isDebugMode": false)
+A: Be sure  that you are using an mSeries.d.ts > 7.28.2. If not, disable debug function at projectSettings.json ("project.debug": false)
+
+8. mSeriesAppsTemplates\Modules\xml(1,1): error XML001: Deploy error - XML file "" has code attribute different than file name.
+A: Make sure that the file name and code attribute are the same.
+
+## Important:
+Do not forget to add/remove the files from you jsproj. (You will break the build if you forget it)
