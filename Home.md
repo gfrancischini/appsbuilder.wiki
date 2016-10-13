@@ -1,7 +1,7 @@
 ## "Download" AppsBuilder and Visual Studio Code (manual process)
 
-1. Copy the folder Software (**\\\br-not-0078\Software**) to your machine
-2. Download the VSCode (https://code.visualstudio.com)
+1. Copy the folder Software (**https://drive.google.com/drive/folders/0ByUszLhlRZthZEFMVDZsRE1vcDQ?usp=sharing**) to your machine
+2. Download VSCode (https://code.visualstudio.com)
 
 ## Installing all extensions
 1. Go to the Extensions Windows (Ctrl+Shift+X)
