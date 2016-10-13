@@ -4,14 +4,14 @@
 2. Download the VSCode (https://code.visualstudio.com)
 
 ## Installing all extensions
-Go to the Extensions Windows (Ctrl+Shift+X)
-Click on the button ... and then click on Install from vsix
-Select the file vscode-apps-builder-extension-0.1.3 (**\\\br-not-0078\Software**)
-Click on the button ... and then click on Install from vsix
-Select the file vscode-apps-debug-extension-0.1.0 (**\\\br-not-0078\Software**)
-Click on the button ... and then click on Install from vsix
-Select the file xml-language-client-0.0.4 (**\\\br-not-0078\Software**)
-Restart the IDE
+1. Go to the Extensions Windows (Ctrl+Shift+X)
+2. Click on the button ... and then click on Install from vsix
+3. Select the file vscode-apps-builder-extension-0.1.3 (**\\\br-not-0078\Software**)
+4. Click on the button ... and then click on Install from vsix
+5. Select the file vscode-apps-debug-extension-0.1.0 (**\\\br-not-0078\Software**)
+6. Click on the button ... and then click on Install from vsix
+7. Select the file xml-language-client-0.0.4 (**\\\br-not-0078\Software**)
+8. Restart the IDE
 
 
 ## Setup your project
@@ -37,5 +37,5 @@ A: Be sure  that you are using an mSeries.d.ts > 7.28.2. If not, disable debug f
 8. mSeriesAppsTemplates\Modules\xml(1,1): error XML001: Deploy error - XML file "" has code attribute different than file name.
 A: Make sure that the file name and code attribute are the same.
 
-## Important:
-Do not forget to add/remove the files from you jsproj. (You will break the build if you forget it)
+## Important
+Do not forget to add/remove the files from you jsproj. (You will break the build if you forget it). With the newest version this is automatically updated!
