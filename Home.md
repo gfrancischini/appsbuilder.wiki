@@ -1,6 +1,6 @@
 ## "Download" AppsBuilder and Visual Studio Code (manual process)
 
-1. Copy the folder Software (**https://drive.google.com/drive/folders/0ByUszLhlRZthZEFMVDZsRE1vcDQ?usp=sharing**) to your machine
+1. Copy the folder Software (**\\172.20.253.21\mSeriesDeploy\Desktop\mSeries Apps vsCode Plugins**) to your machine
 2. Download VSCode (https://code.visualstudio.com)
 
 ## Installing all extensions
