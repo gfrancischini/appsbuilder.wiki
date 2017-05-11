@@ -6,11 +6,11 @@
 ## Installing all extensions
 1. Go to the Extensions Windows (Ctrl+Shift+X)
 2. Click on the button ... and then click on Install from vsix
-3. Select the file vscode-apps-builder-extension-0.1.3
+3. Select the file vscode-apps-builder-extension-0.1.5
 4. Click on the button ... and then click on Install from vsix
-5. Select the file vscode-apps-debug-extension-0.1.3 
+5. Select the file vscode-apps-debug-extension-0.1.6
 6. Click on the button ... and then click on Install from vsix
-7. Select the file xml-language-client-0.0.4
+7. Select the file xml-language-client-0.0.5
 8. Restart the IDE
 
 
