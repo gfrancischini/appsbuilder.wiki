@@ -22,13 +22,15 @@ Also, some of the commands are available on right click context menu (group Quic
     * Right click on `Module` folder or inside module folder and select the command `Create new Template here`.
 > Tip: Visit the VS Code documentation and learn more about the build in commands, tasks, extensions. [Documentation](https://code.visualstudio.com/Docs)
 
-## Installing
-* Go to the Extensions Windows (`Ctrl+Shift+X`)
-* Click on the button `...` and then click on `Install from vsix`
-* Select the file `vscode-apps-builder-extension-0.1.3`
-* Restart the IDE
-
 ## Get up and running straight away
+* Open your project folder
+* Your project should already have the configuration files, if not skip to session #Initializing project
+* Press (`Ctrl+Shift+P`) and type "Mobile Apps: Initialize Deploy Settings" -> A file called deploySettings.json will be created
+* Press (`Ctrl+Shift+P`) and type "Mobile Apps: Configure Environment" -> Configure you enviroment there.
+* Press (`F7`) to build and deploy your solution
+
+
+## Initializing project
 * Open your project folder
 * Initialize the application by running the command palette by pressing (`Ctrl+Shift+P` or `Cmd+Shift+P` on Mac) and typing `Mobile Apps : Initialize Project`. This should create 4 files (projectSettings.json, tsconfig.json, deploySettings.json and ./.vscode/settings.json)
 * Open you project folder and delete the bin folder inside MSeriesAppsTemplates (this is a Apps Studio Trash directory)
